@@ -16,7 +16,7 @@ website_route_rules = [
 add_to_apps_screen = [
     {
         "name": "drive",
-        "logo": "/assets/drive/frontend/favicon-310x310.png",
+        "logo": "/assets/drive/frontend/icon_Drive.png",
         "title": "Drive",
         "route": "/drive",
         "has_permission": "drive.api.product.access_app",
