@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://frappe.io/products/drive">
-    <img src=".github/new_logo.svg" height="80" width="80" alt="Frappe Drive Logo">
+    <img src=".github/new_logo.svg" height="80" width="80" alt="Gralab Drive Logo">
   </a>
   <h2>Frappe Drive</h2>
 
@@ -222,7 +222,7 @@ There are many ways you can contribute even if you don't code:
 	<a href="https://frappe.io" target="_blank">
 		<picture>
 			<source media="(prefers-color-scheme: dark)" srcset="https://frappe.io/files/Frappe-white.png">
-			<img src="https://frappe.io/files/Frappe-black.png" alt="Frappe Technologies" height="28"/>
+			<img src="https://frappe.io/files/Frappe-black.png" alt="Gralab Technologies" height="28"/>
 		</picture>
 	</a>
 </div>

@@ -149,7 +149,7 @@ def create_notification(from_user, to_user, type, entity, message=None):
 def send_share_email(to, message, link, team, type_):
     frappe.sendmail(
         recipients=to,
-        subject=f"Frappe Drive - {type_.capitalize()} Shared",
+        subject=f"Gralab Drive - {type_.capitalize()} Shared",
         template="drive_share",
         args={
             "message": message,

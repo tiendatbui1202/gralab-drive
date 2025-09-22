@@ -30,7 +30,7 @@ MIME_LIST_MAP = {
         "application/x-abiword",
         "frappe_doc",
     ],
-    "Frappe Document": [
+    "Gralab Document": [
         "frappe_doc",
     ],
     "Spreadsheet": [

@@ -39,7 +39,7 @@ class DriveUserInvitation(Document):
     def invite_via_email(self):
         frappe.sendmail(
             recipients=self.email,
-            subject=f"Frappe Drive - Invitation",
+            subject=f"Gralab Drive - Invitation",
             template="drive_invitation",
             args={
                 "invite_link": frappe.utils.get_url(

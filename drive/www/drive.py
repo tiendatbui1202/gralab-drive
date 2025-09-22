@@ -18,7 +18,7 @@ def get_context():
     context.csrf_token = csrf_token
     context.site_name = frappe.local.site
 
-    context.title = "Frappe Drive"
+    context.title = "Gralab Drive"
     context.description = "Visit Drive online."
     context.og_image = "https://raw.githubusercontent.com/frappe/drive/main/.github/og_1200.png"
 

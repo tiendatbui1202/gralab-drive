@@ -1,8 +1,8 @@
 from . import __version__ as app_version
 
 app_name = "drive"
-app_title = "Frappe Drive"
-app_publisher = "Frappe Technologies Pvt. Ltd."
+app_title = "Gralab Drive"
+app_publisher = "Gralab Technologies Pvt. Ltd."
 app_description = "An easy to use, document sharing and management solution."
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"

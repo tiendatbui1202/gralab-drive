@@ -76,7 +76,7 @@ export const getDocuments = createResource({
   ...COMMON_OPTIONS,
   url: "drive.api.list.files",
   makeParams: (params) => {
-    return { ...params, file_kinds: '["Frappe Document"]' }
+    return { ...params, file_kinds: '["Gralab Document"]' }
   },
   cache: "document-folder-contents",
 })
